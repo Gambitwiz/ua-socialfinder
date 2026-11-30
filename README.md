@@ -28,14 +28,14 @@ Then open http://127.0.0.1:4310. Internet access loads optional Google Fonts; sy
 - `_bmad-output/implementation-artifacts/spec-socialfinder.md`: BMAD build specification and review record.
 - `_bmad/` and `.agents/skills/`: installed BMAD Method workflow.
 
-Organizer event editing is not implemented; it was a Could-have in the SOW. This mockup focuses on student discovery and planning. The demo date is fixed to November 17–22, 2026, clearly labeled in the interface.
+Organizer event editing is not implemented; it was a Could-have in the SOW. This mockup focuses on student discovery and planning. The demo date is fixed to December 8–13, 2026, clearly labeled in the interface.
 
 
 ## Google Calendar demonstration
 
 1. Open **My calendar** and choose **Try the mock connection**.
 2. Continue with the fictional Jamie Parker account and acknowledge the simulation. No Google sign-in occurs.
-3. Review five fictional commitments in the November 17–22 agenda.
+3. Review five fictional commitments in the December 8–13 agenda.
 4. Add **Sunset Walk & Talk** to demonstrate its overlap with the project meeting. Confirm the overlap or cancel.
 5. Add **Board Games, New Names** to show a conflict-free event. Open Manage to remove it; duplicate additions are prevented.
 6. Open event details from Discover to access the same calendar flow. Connected event cards show schedule-fit badges.

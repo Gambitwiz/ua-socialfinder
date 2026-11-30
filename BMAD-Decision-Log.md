@@ -71,3 +71,8 @@ The user requested continued improvement and a mock Google Calendar feature usin
 | C09 | User asked to continuously improve the experience. | Completed a bounded implementation, review, correction and validation cycle; added mobile navigation wrapping and a keyboard skip link. | No unrequested recurring automation or claim of background work was created. |
 
 Validation: `node --test tests/calendar.test.cjs` passed all nine tests; JS syntax checks passed. Browser checks covered consent gating, overlaps, add/remove, duplicate prevention, reload persistence, connection from details, parent-dialog preservation, disconnect, saved-plan preservation and mobile overflow. Calendar data is still fictional and local to each browser.
+
+
+## Presentation date refresh — November 30, 2026
+
+Accepted reviewer feedback to move past demo events into the future. The live mockup and sample Google Calendar now use December 8–13, 2026 (Tuesday–Sunday), after the scheduled December 2 presentation. Updated event data, fictional commitments, date filters, cards, detail dialogs, calendar illustration, agenda, connection consent text, banner and current demo guide together. Replaced relative Today/Tomorrow/This weekend labels with explicit demo dates. Event IDs, times, preferences, recommendations, guardrails and existing saved selections remain unchanged. Earlier log entries retain their original dates as historical records.
